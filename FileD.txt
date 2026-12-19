@@ -2,3 +2,6 @@ This is if FileD
 
 change is inevitablle
 change isvery very troublemaker
+
+
+SQUASH MERGE TEST
