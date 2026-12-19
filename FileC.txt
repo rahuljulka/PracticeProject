@@ -1,3 +1,11 @@
 This is FileC
 
 made change to FileC from main branch
+
+
+
+
+
+
+
+SQUASH MERGE TEST to FileC from child1"
